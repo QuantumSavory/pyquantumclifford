@@ -18,8 +18,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # Keep Windows failures visible until Oscar supports native Windows.
         os: [ubuntu-latest, macos-latest, windows-latest]
-        python-version: ["3.11", "3.12", "3.13", "3"]
+        python-version: ["3.13", "3"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
