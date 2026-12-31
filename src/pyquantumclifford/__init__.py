@@ -9,4 +9,4 @@ jl.seval("using QuantumClifford.ECC")
 QuantumClifford = jl.QuantumClifford
 ECC = jl.QuantumClifford.ECC
 
-__all__ = ["jl", "QuantumClifford", "ECC"]
+__all__ = ["ECC", "QuantumClifford", "jl"]
