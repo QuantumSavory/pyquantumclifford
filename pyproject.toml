@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Stefan Krastanov", email = "stefan@krastanov.org" }
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.13"
 dependencies = [
     "juliacall>=0.9.27",
     "juliapkg>=0.1.13",

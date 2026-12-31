@@ -3,7 +3,9 @@
 Thin Python wrapper for [`QuantumClifford.jl`](https://qc.quantumsavory.org/stable/) and [`QuantumClifford.ECC`](https://qc.quantumsavory.org/stable/ECC_API/) using the JuliaPy stack.
 Supports extremely fast Stabilizer state simulations, weakly non-Clifford dynamics, and generation of many modern quantum error correcting codes.
 
-## Instalation
+## Installation
+
+Python 3.13 or later is required.
 
 ```
 pip install pyquantumclifford
